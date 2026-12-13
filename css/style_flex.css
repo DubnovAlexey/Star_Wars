@@ -1,5 +1,6 @@
 .flex-container {
     width: 900px;
+    max-width: 100%; /* на узком экране (iPhone) не вылезает вбок */
     height: 400px;
     background-color: lightpink;
     margin: 0 auto;
